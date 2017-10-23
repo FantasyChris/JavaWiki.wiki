@@ -1,4 +1,4 @@
-# Package两种方法
+# package两种方法
 如果将一个类打包，则使用该类时，必须使用该类的全名（例如：com.FantasyChris），Java编译器才会找到该类。
 
 也可以使用import在文件的开头引入要使用的类；例如：
